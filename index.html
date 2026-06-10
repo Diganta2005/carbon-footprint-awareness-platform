@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarbonWise | Carbon Footprint Awareness Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="CarbonWise home">
+        <span class="brand-mark" aria-hidden="true">CW</span>
+        <span>CarbonWise</span>
+      </a>
+      <div class="nav-links">
+        <a href="#calculator">Calculator</a>
+        <a href="#insights">Insights</a>
+        <a href="#actions">Actions</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Carbon Footprint Awareness Platform</p>
+        <h1>Measure your daily emissions and build cleaner habits.</h1>
+        <p class="hero-copy">CarbonWise estimates travel, energy, diet, and waste impact, then turns the result into practical climate actions you can start this week.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#calculator">Calculate footprint</a>
+          <a class="button secondary" href="#actions">View reduction plan</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-band" aria-label="Platform highlights">
+      <div>
+        <strong>4</strong>
+        <span>impact areas</span>
+      </div>
+      <div>
+        <strong>Live</strong>
+        <span>personal estimate</span>
+      </div>
+      <div>
+        <strong>12</strong>
+        <span>reduction tips</span>
+      </div>
+    </section>
+
+    <section id="calculator" class="calculator-section">
+      <div class="section-heading">
+        <p class="eyebrow">Footprint Calculator</p>
+        <h2>Estimate your monthly carbon footprint</h2>
+        <p>Adjust the values to match your lifestyle. The score updates instantly and shows where your biggest improvement opportunity is.</p>
+      </div>
+
+      <div class="calculator-layout">
+        <form class="calculator" id="carbonForm">
+          <label>
+            Weekly car travel
+            <span><output id="carOutput">80</output> km</span>
+            <input type="range" id="carKm" min="0" max="500" value="80" step="5">
+          </label>
+
+          <label>
+            Monthly electricity use
+            <span><output id="electricityOutput">160</output> kWh</span>
+            <input type="range" id="electricityKwh" min="20" max="600" value="160" step="10">
+          </label>
+
+          <label>
+            Diet pattern
+            <select id="dietType">
+              <option value="1.7">Meat-heavy</option>
+              <option value="1.2" selected>Mixed diet</option>
+              <option value="0.8">Vegetarian</option>
+              <option value="0.55">Vegan / plant-forward</option>
+            </select>
+          </label>
+
+          <label>
+            Waste generated weekly
+            <span><output id="wasteOutput">8</output> kg</span>
+            <input type="range" id="wasteKg" min="1" max="35" value="8" step="1">
+          </label>
+        </form>
+
+        <aside class="result-panel" aria-live="polite">
+          <p class="result-label">Estimated monthly footprint</p>
+          <div class="score"><span id="totalScore">0</span><small>kg CO2e</small></div>
+          <div class="rating" id="rating">Calculating</div>
+          <div class="bars" id="bars" aria-label="Emission category breakdown"></div>
+          <p class="recommendation" id="recommendation">Update the inputs to get a personalized recommendation.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="insights" class="insights-section">
+      <div class="section-heading compact">
+        <p class="eyebrow">Insights</p>
+        <h2>Where everyday emissions come from</h2>
+      </div>
+      <div class="insight-grid">
+        <article class="insight-card">
+          <span class="icon" aria-hidden="true">01</span>
+          <h3>Transport</h3>
+          <p>Short car trips add up quickly. Public transport, carpooling, cycling, and walking can reduce fuel-related emissions.</p>
+        </article>
+        <article class="insight-card">
+          <span class="icon" aria-hidden="true">02</span>
+          <h3>Home Energy</h3>
+          <p>Efficient appliances, LED lighting, natural ventilation, and switching off idle devices lower electricity demand.</p>
+        </article>
+        <article class="insight-card">
+          <span class="icon" aria-hidden="true">03</span>
+          <h3>Food Choices</h3>
+          <p>Plant-forward meals, seasonal produce, and less food waste reduce emissions linked to farming, storage, and transport.</p>
+        </article>
+        <article class="insight-card">
+          <span class="icon" aria-hidden="true">04</span>
+          <h3>Waste</h3>
+          <p>Repairing, reusing, composting, and recycling keep materials in use for longer and reduce landfill methane.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="actions" class="action-section">
+      <div class="section-heading">
+        <p class="eyebrow">Reduction Plan</p>
+        <h2>Start with high-impact actions</h2>
+        <p>Choose a few habits you can repeat. Consistency matters more than perfection.</p>
+      </div>
+      <div class="action-list">
+        <div class="action-item">
+          <input type="checkbox" id="action1">
+          <label for="action1">Replace two car trips per week with walking, cycling, or public transport.</label>
+        </div>
+        <div class="action-item">
+          <input type="checkbox" id="action2">
+          <label for="action2">Run fans, AC, and appliances only when needed; switch off idle devices.</label>
+        </div>
+        <div class="action-item">
+          <input type="checkbox" id="action3">
+          <label for="action3">Plan one plant-forward day each week and avoid wasting cooked food.</label>
+        </div>
+        <div class="action-item">
+          <input type="checkbox" id="action4">
+          <label for="action4">Carry a bottle, bag, and lunch box to avoid single-use items.</label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for Challenge 3: Carbon Footprint Awareness Platform.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
