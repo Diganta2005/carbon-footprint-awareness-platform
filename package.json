@@ -1,0 +1,17 @@
+{
+  "name": "carbon-footprint-awareness-platform",
+  "version": "1.0.0",
+  "description": "A carbon footprint awareness platform with calculator, insights, and reduction tips.",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "carbon-footprint",
+    "sustainability",
+    "climate-action",
+    "accessibility"
+  ],
+  "author": "Diganta2005",
+  "license": "MIT"
+}

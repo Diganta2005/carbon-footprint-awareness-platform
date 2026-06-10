@@ -10,6 +10,7 @@ CarbonWise is a responsive awareness website built for Challenge 3. It helps use
 - Awareness cards for transport, energy, food, and waste
 - Action checklist for cleaner habits
 - Responsive and accessible layout
+- Automated tests for calculator logic
 
 ## Tech Stack
 
@@ -20,6 +21,16 @@ CarbonWise is a responsive awareness website built for Challenge 3. It helps use
 ## How to Run Locally
 
 Open `index.html` in your browser.
+
+## Testing
+
+Run the automated tests with:
+
+```bash
+npm test
+```
+
+See `TESTING.md` for the full manual QA checklist.
 
 ## How to Submit
 
